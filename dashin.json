@@ -1,0 +1,34 @@
+{
+    "name": "dashin",
+    "version": "1.0.0",
+    "description": "MPEG-DASH and HLS client",
+    "filters": [
+        "dashin"
+    ],
+    "help": "This filter reads MPEG-DASH manifests (.mpd) and HLS playlists (.m3u8), chooses the quality of each stream from the download rate, and fetches the segments. It understands the spatial relationship description (SRD) of tiled videos, 360-degree ones included. HLS playlists are read when their segments are fragmented MP4, not MPEG-TS.",
+    "support": [
+        "video",
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/dashin",
+    "filter_source": {
+        "dashin": "dmx_dash.c"
+    },
+    "Format": [
+        "MPEG-DASH",
+        "HLS",
+        "SRD tiles"
+    ],
+    "extension": {
+        "mpd": "video",
+        "m3u8": "video"
+    },
+    "using": [
+        "mm_solver_1.0.11"
+    ],
+    "patents": {
+        "status": "licence-required",
+        "note": "HTTP adaptive streaming; MPEG-DASH was licensed by the MPEG LA pool",
+        "checked": "2026-12-21"
+    }
+}

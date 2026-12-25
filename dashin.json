@@ -24,7 +24,8 @@
         "m3u8": "video"
     },
     "using": [
-        "mm_solver_1.0.11"
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.17"
     ],
     "patents": {
         "status": "licence-required",
